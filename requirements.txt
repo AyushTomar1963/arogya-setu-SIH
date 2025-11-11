@@ -1,0 +1,21 @@
+# --- Server & Web ---
+fastapi
+uvicorn
+python-dotenv
+
+# --- Communication ---
+twilio
+
+# --- Google Cloud Services ---
+google-cloud-aiplatform
+google-cloud-storage
+google-cloud-translate
+
+# --- AI & Data Processing ---
+langchain
+langchain-google-vertexai
+pypdf
+scikit-learn
+
+# --- For Local Testing (Optional but Recommended) ---
+# googletrans==4.0.0-rc1 
