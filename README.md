@@ -285,7 +285,7 @@ twilio-fastapi-lab/
 
 ## Security Considerations
 
-**IMPORTANT:** The current codebase contains hardcoded API keys. Before deploying to production:
+Credentials are read from environment variables (see `.env.example`); never commit a real `.env`. Before deploying to production:
 
 1. **Never commit API keys** to version control
 2. **Use environment variables** for all sensitive credentials:
